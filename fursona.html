@@ -1,178 +1,194 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Euroblitz Fursona</title>
+    <title>Euroblitz Fursona</title>
 </head>
-
 <style>
-html, body {
-  width: 100%;
-  overflow-x: hidden;
-}
-
-body {
-  margin: 0;
-  min-height: 100vh;
-  display: grid;
-  place-items: center;
-  font-family: "Roboto";
-  background-color: #eeeeee;
-  color: #202020;
-}
-
-.container {
-  max-width: 600px;
-  width: 100%;
-  text-align: justify;
-  text-justify: inter-word;
-margin: 16px auto;
-padding: 0 16px;
-}
-
-img {
-  max-width: 100%;
-  height: auto;
-}
-.imgborder {
-  border: 3px solid #000000;
-}
-p {
-  line-height: 1.8;
-  font-size: 16px;
-
-
-}
-         .image-grid {
-         display: grid;
-         grid-template-columns: repeat(auto-fill, minmax(128px, 1fr));
-         gap: 2px; }
-         .image-item {
-         position: relative;
-         overflow: hidden;
-         width: 100%;
-         /* 1:1 aspect */
-         padding-bottom: 100%; }
-         .image-item img {
-         position: absolute;
-         top: 0;
-         left: 0;
-         width: 100%;
-         height: 100%;
-         object-fit: cover; }
+    *, *::before, *::after {
+        box-sizing: border-box;
+    }
+    
+    html {
+        width: 100%;
+    }
+    
+    body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: "Roboto", sans-serif;
+        background-color: #202020;
+        color: #eeeeee;
+    }
+    .text-image {
+        display: flow-root;
+        text-align: left;
+    }
+    .float-right {
+        float: right;
+        height: 128px;
+        margin: 6px 0 0 12px;
+        margin-bottom: 0px;
+        display: block;
+    }
+    .container {
+        max-width: 600px;
+        width: 100%;
+        margin: 16px auto;
+        padding: 0 16px;
+        text-align: justify;
+        text-justify: inter-word;
+        overflow-wrap: break-word;
+    }
+    
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+    
+    .imgborder {
+        border: 3px solid #000000;
+    }
+    
+    p {
+        line-height: 1.8;
+        font-size: 16px;
+    }
+    
+    .image-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(min(128px, 100%), 1fr));
+        gap: 2px;
+    }
+    
+    .image-item {
+        aspect-ratio: 1 / 1;
+        overflow: hidden;
+    }
+    
+    .image-item img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
 </style>
 
-<main class="container">
+<body>
+    <main class="container">
+        <h2>Meu fursona</h2>
+        <img src="https://gcdnb.pbrd.co/images/QC9Wz1ncpyQK.png"></img>
+        <p>É aqui que guardo todos os desenhos do meu fursona, de presentes, commissions, aparições, até ref sheet e tudo mais. E tudo que não caberia em uma badge também. O Euro é uma criação minha, então obviamente peço pra não usar ele sem a minha permissão, mas pode ficar a vontade pra fazer desenho, apertar e essas coisas. Alguém já se apropriou dele uma vez, fez um perfil falso e se passou por mim por um bom tempo falando com gente que eu não conhecia. Ele é bastante querido pra mim, e considero ele como uma extensão minha.</p>
+        <p>E se você me encontrou por aí e escaneou o código QR na minha badge, eu não mordo, só sou um pouquinho introvertido, mas amo conhecer gente nova!</p>
 
+        <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/main/img/fursona-gallery/ref-capycorn_.jpg" class="imgborder"></img>
+        Minha ref sheet mais recente feita pela <a href="https://bsky.app/profile/capycorn.bsky.social">@capycorn</a>
 
-<h2>Meu fursona</h2>
-<img src="https://gcdnb.pbrd.co/images/QC9Wz1ncpyQK.png"></img>
-<p>É aqui que guardo todos os desenhos do meu fursona, de presentes, commissions, aparições, até ref sheet e tudo mais. E tudo que não caberia em uma badge também. O Euro é uma criação minha, então obviamente peço pra não usar ele sem a minha permissão, mas pode ficar a vontade pra fazer desenho, apertar e essas coisas. Alguém já se apropriou dele uma vez, fez um perfil falso e se passou por mim por um bom tempo falando com gente que eu não conhecia. Ele é bastante querido pra mim, e considero ele como uma extensão minha.</p>
-<p>E se você me encontrou por aí e escaneou o código QR na minha badge, eu não mordo, só sou um pouquinho introvertido, mas amo conhecer gente nova!</p>
+        <p>E se também temos algum assunto a tratar, seja não resolvido, mal resolvido, mal entendidos, retratações, dívidas, contas para pagar, carnês, prazos ou qualquer coisa do tipo, eu dou satisfação, só me chamar pra uma conversa. Não sou a mesma pessoa de antes, e amadureci bastante.</p>
 
-<img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/main/img/fursona-gallery/ref-capycorn_.jpg" class="imgborder"></img>
-Minha ref sheet mais recente feita pela <a href="https://bsky.app/profile/capycorn.bsky.social">@capycorn</a>
+        <p><i>E sim, eu bem que poderia fazer algo bonitinho, com animação, efeito de pirocas voadoras em JavaScript, purpurina, bem gay, BEM VIADO MESMO... e tudo mais, só que eu tenho PAVOR de JS e prefiro os meus sites assim simplezinhos, só com o básico de CSS pra formatação como se fosse um documento de texto mesmo. Até pq o 4G tá caro e com menos coisa pra carregar o seu plano agradece. E tem muita coisa que a internet não precisa pra funcionar direito...</i></p>
 
-<p>E se também temos algum assunto a tratar, seja não resolvido, mal resolvido, mal entendidos, retratações, dívidas, contas para pagar, carnês, prazos ou qualquer coisa do tipo, eu dou satisfação, só me chamar pra uma conversa.</p>
+        <h2>Aparência</h2>
+        <p>No geral, o Euro é um urso cinzento de pelagem roxa, com tons mais claros de roxo e rosa. Corpo gordinho e baixo, geralmente usando uma camisa simples por baixo e uma jaqueta de couro preta por cima semi-aberta. De acessório só um óculos de grau, e piercings mais escondidos por baixo da camisa, nos mamilos. Tem chifres e uma cicatriz no olho esquerdo, e esse mesmo olho é cego e de um tom azul mais clarinho.</p>
 
-<p><i>E sim, eu bem que poderia fazer algo bonitinho, com animação, efeito de pirocas voadoras em JavaScript, purpurina, bem gay, BEM VIADO MESMO... e tudo mais, só que eu tenho PAVOR de JS e prefiro os meus sites assim simplezinhos, só com o básico de CSS pra formatação como se fosse um documento de texto mesmo. Até pq o 4G tá caro e com menos coisa pra carregar o seu plano agradece. E tem muita coisa que a internet não precisa pra funcionar direito...</i></p>
+        <p>O Euro também é originalmente mudo, e só consegue se comunicar por sons, gestos e grunhidos na maioria das situações, apesar de entender muito bem seres humanos e ser o urso mais empático que você vai conhecer por aí. Tem lore, mas é bobinha e escrevi quando eu tinha uns 17 anos pra mais.</p>
 
-<h2>Aparência</h2>
-<p>No geral, o Euro é um urso cinzento de pelagem roxa, com tons mais claros de roxo e rosa. Corpo gordinho e baixo, geralmente usando uma camisa simples por baixo e uma jaqueta de couro preta por cima semi-aberta. De acessório só um óculos de grau, e piercings mais escondidos por baixo da camisa, nos mamilos. Tem chifres e uma cicatriz no olho esquerdo, e esse mesmo olho é cego e de um tom azul mais clarinho.</p>
+        <h2>Gosto de</h2>
+        <p>Músca · Daft Punk · French House · Vaporwave · Death's Dynamic Shroud · Justice · Tecnologia · Informática · Linux · Software Livre · Programação · Paisagens · Caminhadas · Beber · Comer pra CARALHO · Cidade grande · Fazer novas amizades · Rodinho de pia · Conversar · Fallout · RuneScape · League of Legends · Praia · Shoppings · Chubby · Abraços · Carinho · RPG · Final Fantasy XIV · One Piece · American Horror Story · The Office · Hunter x Hunter · Dead by Daylight · Gatos · Cachorros · Dragões</p>
 
-<p>O Euro também é originalmente mudo, e só consegue se comunicar por sons, gestos e grunhidos na maioria das situações, apesar de entender muito bem seres humanos e ser o urso mais empático que você vai conhecer por aí. Tem lore, mas é bobinha e escrevi quando eu tinha uns 17 anos pra mais.</p>
+        <h2>Não curto muito</h2>
+        <p><b>Berinjela</b> - Apesar de ter comido uma caponata de berinjela uma vez e não ter odiado, acho que é a única comida que eu não gosto e não suporto cheiro nem textura, já tentamos empanar, fazer lasanha, fritar, ensopar, salada... Mas não desce até hoje.</p>
+        <p><b>Microsoft</b> - Microslop, o resto não cabe aqui.</p>
+        <p><b>Gente que me manda "bom dia", e espera 3 horas pra eu responder e depois mandar mensagem sobre o que quer</b> - Eu sou bem direto nas minhas mensagens pessoais e principalmente no trabalho, e desde sempre isso me incomodou, acho até engraçado deixar a pessoa lá mofando com o "oi" dela até ela me perguntar o que quer. Como eu disse, eu não mordo, só chega e pergunta. Inclusive <a href="https://nohello.net/en/">tem um artigo interessante falando sobre isso.</a></p>
 
-<h2>Gosto de</h2>
-<p>Músca · Daft Punk · French House · Vaporwave · Death's Dynamic Shroud · Justice · Tecnologia · Informática · Linux · Software Livre · Programação · Paisagens · Caminhadas · Beber · Comer pra CARALHO · Cidade grande · Fazer novas amizades · Rodinho de pia · Conversar · Fallout · RuneScape · League of Legends · Praia · Shoppings · Chubby · Abraços · Carinho · RPG · Final Fantasy XIV · One Piece · American Horror Story · The Office · Hunter x Hunter · Dead by Daylight · Gatos · Cachorros · Dragões</p>
-
-<h2>Não curto muito</h2>
-<p><b>Berinjela</b> - Apesar de ter comido uma caponata de berinjela uma vez e não ter odiado, acho que é a única comida que eu não gosto e não suporto cheiro nem textura, já tentamos empanar, fazer lasanha, fritar, ensopar, salada... Mas não desce até hoje.</p>
-<p><b>Microsoft</b> - Microslop, o resto não cabe aqui.</p>
-<p><b>Gente que me manda "bom dia", e espera 3 horas pra eu responder e depois mandar mensagem sobre o que quer</b> - Eu sou bem direto nas minhas mensagens pessoais e principalmente no trabalho, e desde sempre isso me incomodou, acho até engraçado deixar a pessoa lá mofando com o "oi" dela até ela me perguntar o que quer. Como eu disse, eu não mordo, só chega e pergunta. Inclusive <a href="https://nohello.net/en/">tem um artigo interessante falando sobre isso.</a></p>
-<p><b>Floppas (Caracais)</b> - Acho que nao tem um vídeo, NAO TEM UM UNICO VÍDEO QUE ESSE BICHO N TA BRAVO ELE ODEIA HUMANOS NAO É POSSIVEL QUE UM DIABO DESSE GOSTE DE GENTE E EU TBM N GOSTO DELE acho engraçadinho mas ele é mt idiota e burro. Talvez pelo fato desse bicho não servir pra ser domesticado igual um gato normal e mesmo assim continuam insistindo com um bicho selvagem dentro de casa. ASSIM COMO QUEM LEVA UMA PORRA DESSAS PRA DENTRO DE CASA TAMBÉM É MALUCO VAI SE FUDER PELO AMOR DE DEUS.</p>
-<h2>Galeria de arte</h2>
-<p>Como não tem JS, só clicar pra abrir a imagem grandona numa nova aba.</p>
-         <div class="image-grid">
+        <p class="text-image">
+            <p><b><img src="https://i.pinimg.com/originals/94/77/7a/94777a22d1aa4813dc487faf6868bced.gif" class="float-right">Floppas (Caracais)</b> - Acho que nao tem um vídeo, NAO TEM UM UNICO VÍDEO QUE ESSE BICHO N TA BRAVO ELE ODEIA HUMANOS NAO É POSSIVEL QUE UM DIABO DESSE GOSTE DE GENTE E EU TBM N GOSTO DELE acho engraçadinho mas ele é mt idiota e burro. Talvez pelo fato desse bicho não servir pra ser domesticado igual um gato normal e mesmo assim continuam insistindo com um bicho selvagem dentro de casa. ASSIM COMO QUEM LEVA UMA PORRA DESSAS PRA DENTRO DE CASA TAMBÉM É MALUCO VAI SE FUDER PELO AMOR DE DEUS.</p>
+        </p>
+        <h2>Galeria de arte</h2>
+        <p>Como não tem JS, só clicar pra abrir a imagem grandona numa nova aba.</p>
+        <div class="image-grid">
             <!-- Example images -->
             <div class="image-item">
-               <img src="https://euroblitz.github.io/img/fursona-gallery/euro-sketch-bactover.jfif" title="Euro sketch by @bactover">
+                <img src="https://euroblitz.github.io/img/fursona-gallery/euro-sketch-bactover.jfif" title="Euro sketch by @bactover">
             </div>
             <div class="image-item">
-               <img src="https://euroblitz.github.io/img/fursona-gallery/euroblito-birthday-lobitop.png" alt="Placeholder Image">
+                <img src="https://euroblitz.github.io/img/fursona-gallery/euroblito-birthday-lobitop.png" alt="Placeholder Image">
             </div>
             <div class="image-item">
-               <img src="https://euroblitz.github.io/img/fursona-gallery/euro-su-theeverybot.jfif" alt="Placeholder Image">
+                <img src="https://euroblitz.github.io/img/fursona-gallery/euro-su-theeverybot.jfif" alt="Placeholder Image">
             </div>
             <div class="image-item">
-               <img src="https://euroblitz.github.io/img/fursona-gallery/gay-bear-robaxed.jpg" alt="Placeholder Image">
+                <img src="https://euroblitz.github.io/img/fursona-gallery/gay-bear-robaxed.jpg" alt="Placeholder Image">
             </div>
             <div class="image-item">
-               <img src="https://euroblitz.github.io/img/fursona-gallery/euro-sub-zero-tonydunkel.jfif" alt="Placeholder Image">
+                <img src="https://euroblitz.github.io/img/fursona-gallery/euro-sub-zero-tonydunkel.jfif" alt="Placeholder Image">
             </div>
             <div class="image-item">
-               <img src="https://euroblitz.github.io/img/fursona-gallery/euro-twhaira.jfif" alt="Placeholder Image">
+                <img src="https://euroblitz.github.io/img/fursona-gallery/euro-twhaira.jfif" alt="Placeholder Image">
             </div>
             <div class="image-item">
-               <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-and-lego-kinguir.jfif">
+                <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-and-lego-kinguir.jfif">
             </div>
             <div class="image-item">
-               <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-and-lobi-lobitop.jfif">
+                <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-and-lobi-lobitop.jfif">
             </div>
             <div class="image-item">
-               <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-building-kinguir.jfif">
+                <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-building-kinguir.jfif">
             </div>
             <div class="image-item">
-               <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-crowdoggo.jfif">
+                <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-crowdoggo.jfif">
             </div>
             <div class="image-item">
-               <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-cyborus.png">
+                <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-cyborus.png">
             </div>
             <div class="image-item">
-               <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-edit-isa.jfif">
+                <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-edit-isa.jfif">
             </div>
             <div class="image-item">
-               <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-gift-tarhunn-hyenaboboca.jfif">
+                <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-gift-tarhunn-hyenaboboca.jfif">
             </div>
             <div class="image-item">
-               <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-halloween-sphynx.jpg">
+                <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-halloween-sphynx.jpg">
             </div>
             <div class="image-item">
-               <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-icon-arcturusthebear.jfif">
+                <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-icon-arcturusthebear.jfif">
             </div>
             <div class="image-item">
-               <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-killyhn.jfif">
+                <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-killyhn.jfif">
             </div>
             <div class="image-item">
-               <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-lettusce.png">
+                <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-lettusce.png">
             </div>
             <div class="image-item">
-               <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-mario-paint-furrobodin.jpg">
+                <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-mario-paint-furrobodin.jpg">
             </div>
             <div class="image-item">
-               <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-neon-theeverybot.jfif">
+                <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-neon-theeverybot.jfif">
             </div>
             <div class="image-item">
-               <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-penguin-theeverybot.jfif">
+                <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-penguin-theeverybot.jfif">
             </div>
             <div class="image-item">
-               <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-ray.png">
+                <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-ray.png">
             </div>
             <div class="image-item">
-               <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-red-theeverybot.jfif">
+                <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/euro-red-theeverybot.jfif">
             </div>
             <div class="image-item">
-               <img src="https://euroblitz.github.io/img/fursona-gallery/euro-su-theeverybot.jfif">
+                <img src="https://euroblitz.github.io/img/fursona-gallery/euro-su-theeverybot.jfif">
             </div>
             <div class="image-item">
-               <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/bern.png">
+                <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/refs/heads/main/img/fursona-gallery/bern.png">
             </div>
-</div>
-<h2>Contato e redes sociais</h2>
-<p><img src="https://i.ibb.co/cjQnCdF/telegram.png"></img> <b>Telegram:</b> <a href="https://t.me/euroblito">euroblito</a>
-<p><img src="https://i.ibb.co/Gf6661L9/discord.png"></img> <b>Discord:</b> <a href="https://discord.com/users/888227570577997865"> euroblitz</a>
-<p><img src="https://i.ibb.co/hRnpRPsC/steam.png"></img> <b>Steam:</b> <a href="https://steamcommunity.com/id/euroblito/">Euroblitz</a>
+        </div>
+        <h2>Contato e redes sociais</h2>
+        <p><img src="https://i.ibb.co/cjQnCdF/telegram.png"></img> <b>Telegram:</b> <a href="https://t.me/euroblito">euroblito</a>
+            <p><img src="https://i.ibb.co/Gf6661L9/discord.png"></img> <b>Discord:</b> <a href="https://discord.com/users/888227570577997865"> euroblitz</a>
+                <p><img src="https://i.ibb.co/hRnpRPsC/steam.png"></img> <b>Steam:</b> <a href="https://steamcommunity.com/id/euroblito/">Euroblitz</a>
 
-</main>
+    </main>
 </body>
+
 </html>
