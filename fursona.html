@@ -74,19 +74,67 @@
         height: 100%;
         object-fit: cover;
     }
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 5px 10px;
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.menu {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    overflow-x: auto;
+    font-size: 16px;
+    gap: 8px;
+}
+
+.menu li {
+    white-space: nowrap;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: underline;
+    color: lightblue;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+html {
+    scroll-behavior: smooth;
+}
 </style>
 
 <body>
     <main class="container">
         <h2>Meu fursona</h2>
         <img src="https://gcdnb.pbrd.co/images/QC9Wz1ncpyQK.png"></img>
+<nav>
+  <ul class="menu">
+    <li><a href="#refsheet">Refsheet</a></li>
+    <li><a href="#introducao">Introdução</a></li>
+    <li><a href="#aparencia">Aparência</a></li>
+    <li><a href="#gostos">Gostos</a></li>
+    <li><a href="#galeria">Galeria</a></li>
+    <li><a href="#redes">Contato</a></li>
+  </ul>
+</nav>
+
         <p>É aqui que guardo todos os desenhos do meu fursona, de presentes, commissions, aparições, até ref sheet e tudo mais. E tudo que não caberia em uma badge também. O Euro é uma criação minha, então obviamente peço pra não usar ele sem a minha permissão, mas pode ficar a vontade pra fazer desenho, apertar e essas coisas. Alguém já se apropriou dele uma vez, fez um perfil falso e se passou por mim por um bom tempo falando com gente que eu não conhecia. Ele é bastante querido pra mim, e considero ele como uma extensão minha.</p>
         <p>E se você me encontrou por aí e escaneou o código QR na minha badge, eu não mordo, só sou um pouquinho introvertido, mas amo conhecer gente nova!</p>
 
         <img src="https://raw.githubusercontent.com/Euroblitz/euroblitz.github.io/main/img/fursona-gallery/ref-capycorn_.jpg" class="imgborder"></img>
         Minha ref sheet mais recente feita pela <a href="https://bsky.app/profile/capycorn.bsky.social">@capycorn</a>
 
-        <p>E se também temos algum assunto a tratar, seja não resolvido, mal resolvido, mal entendidos, retratações, dívidas, contas para pagar, carnês, prazos ou qualquer coisa do tipo, eu dou satisfação, só me chamar pra uma conversa. Não sou a mesma pessoa de antes, e amadureci bastante.</p>
+        <p>E se também temos algum assunto a tratar, seja não resolvido, mal resolvido, mal entendidos, retratações, dívidas, contas para pagar, carnês, prazos ou qualquer coisa do tipo, eu dou satisfação, só me chamar pra uma conversa. Amadureci bastante ;).</p>
 
         <p><i>E sim, eu bem que poderia fazer algo bonitinho, com animação, efeito de pirocas voadoras em JavaScript, purpurina, bem gay, BEM VIADO MESMO... e tudo mais, só que eu tenho PAVOR de JS e prefiro os meus sites assim simplezinhos, só com o básico de CSS pra formatação como se fosse um documento de texto mesmo. Até pq o 4G tá caro e com menos coisa pra carregar o seu plano agradece. E tem muita coisa que a internet não precisa pra funcionar direito...</i></p>
 
@@ -100,6 +148,7 @@
 
         <h2>Não curto muito</h2>
         <p><b>Berinjela</b> - Apesar de ter comido uma caponata de berinjela uma vez e não ter odiado, acho que é a única comida que eu não gosto e não suporto cheiro nem textura, já tentamos empanar, fazer lasanha, fritar, ensopar, salada... Mas não desce até hoje.</p>
+        <p><b>Microsoft</b> - Microslop, o resto não cabe aqui.</p>
         <p><b>Microsoft</b> - Microslop, o resto não cabe aqui.</p>
         <p><b>Gente que me manda "bom dia", e espera 3 horas pra eu responder e depois mandar mensagem sobre o que quer</b> - Eu sou bem direto nas minhas mensagens pessoais e principalmente no trabalho, e desde sempre isso me incomodou, acho até engraçado deixar a pessoa lá mofando com o "oi" dela até ela me perguntar o que quer. Como eu disse, eu não mordo, só chega e pergunta. Inclusive <a href="https://nohello.net/en/">tem um artigo interessante falando sobre isso.</a></p>
 
